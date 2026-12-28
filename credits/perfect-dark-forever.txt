@@ -1,4 +1,8 @@
-Perfect Dark Forever, GLideN64 edition
+Perfect Dark Forever 0.99
 By Howardphilips
-GLideN64 edition, with new and reworked textures, by Xii-Nyth
+Based on the original retexturing project by Howardphilips
 https://www.emutalk.net/threads/perfect-dark-texture-pack-wip-perfect-dark-forever.57318/
+
+GLideN64 edition, with new and reworked textures, by Xii-Nyth: its textures
+stay where 0.99 has none (the fonts, the interface, some effects and
+characters), or has a smaller picture.

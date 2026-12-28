@@ -13,7 +13,7 @@ unpacks them while they download, straight into its own folder.
 | Turok 3: Shadow of Oblivion | [Turok 3 Reloaded 1.0.1](https://github.com/GhostlyDark/Turok3-Reloaded) | GhostlyDark | 472 MB | 491 MB |
 | Resident Evil 2 | [RE2 Reloaded 2.0.0](https://github.com/GhostlyDark/RE2-Reloaded) | GhostlyDark | 1.6 GB | 1.8 GB |
 | Banjo-Kazooie (texts and icons only) | [BK Reloaded 0.2.1](https://github.com/GhostlyDark/BK-Reloaded) | GhostlyDark | 61 MB | 65 MB |
-| Perfect Dark | [Perfect Dark Forever, GLideN64 edition](https://www.emutalk.net/threads/perfect-dark-texture-pack-wip-perfect-dark-forever.57318/) | Howardphilips and Xii-Nyth | 375 MB | 404 MB |
+| Perfect Dark | [Perfect Dark Forever 0.99](https://www.emutalk.net/threads/perfect-dark-texture-pack-wip-perfect-dark-forever.57318/), completed by its GLideN64 edition (fonts, interface) | Howardphilips and Xii-Nyth | 472 MB | 488 MB |
 | Castlevania: Legacy of Darkness | [gitech's pack 1.1](https://www.emutalk.net/threads/castlevania-lod-hi-res-texture-pack-wip.43535/) | gitech | 356 MB | 372 MB |
 | Duke Nukem 64 | [SomeThingEviL's pack](https://www.emutalk.net/threads/somethingevils-duke-nukem-64-high-resolution-textures.43893/), from the Duke Nukem 3D High Resolution Pack | SomeThingEviL and the High Resolution Pack's artists | 112 MB | 113 MB |
 | Star Fox 64 (texts, interface, portraits and effects) | [Razius's pack](https://emulationking.com/nintendo/n64/games/starfox64/texturepacks/razius/) | Razius | 49 MB | 54 MB |
