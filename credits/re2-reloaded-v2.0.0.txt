@@ -1,0 +1,24 @@
+Author: GhostlyDark
+Last Updated: 2025-03-26
+Release: v2.0.0
+
+Website:
+https://evilgames.eu/texture-packs/re2-reloaded.htm
+
+GitHub:
+https://github.com/GhostlyDark/RE2-Reloaded
+
+
+
+===========
+= Sources =
+===========
+
+Resident Evil 2 Seamless HD Project (by MoArtis, Kayael, Doze_D, FrankWesker)
+https://www.reshdp.com/re2/
+
+Resident Evil 3 Seamless HD Project (by MoArtis, Kayael, Doze_D, FrankWesker)
+https://www.reshdp.com/re3/
+
+RE-Enhance - RE2 (by SonicB00m)
+https://www.moddb.com/mods/reenhance-re2

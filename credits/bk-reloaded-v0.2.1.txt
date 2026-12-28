@@ -1,0 +1,40 @@
+Author: GhostlyDark
+Last Updated: 2026-08-08
+v0.2.1
+Progress: UI only
+
+Website:
+https://evilgames.eu/texture-packs/bk-reloaded.htm
+
+GitHub:
+https://github.com/GhostlyDark/BK-Reloaded
+
+
+
+===========
+= Credits =
+===========
+
+GhostlyDark:
+Main pack creator
+
+brochacho:
+Flight and shock jump pad, Grunty (Final) portrait, Puzzle transition
+
+Cloudy:
+Japanese in-game font
+
+Granvillimus:
+Gold shine, Health animation icons, Level names
+
+intermissionfb:
+GoldenEye 007 HD textures
+
+James:
+Control Stick animation
+
+Jorginator:
+Health animation icons (original render)
+
+toonjoey:
+Mumbo painting in Mad Monster Mansion
