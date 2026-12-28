@@ -1,0 +1,73 @@
+Author: GhostlyDark
+Last Updated: 2026-02-16
+Release: v11.0.2
+Progress: 100%
+
+Website:
+https://evilgames.eu/texture-packs/mm-reloaded.htm
+
+GitHub:
+https://github.com/GhostlyDark/MM-Reloaded
+https://github.com/GhostlyDark/MM-Reloaded-Dolphin
+https://github.com/GhostlyDark/MM-Reloaded-2S2H
+
+
+
+===========
+= Sources =
+===========
+
+Asra:
+Custom chests, crates and pots
+
+Batts:
+Eye drops and prescription icons
+
+Bighead:
+Golden chest edit
+
+BLUEamnesiac's Artwork:
+https://www.deviantart.com/blueamnesiac/gallery/30516496/cg-art
+
+Blue Flame Icon (used for custom model Kristin):
+https://www.psdgraphics.com/psd/blue-flame-icon-psd/
+
+Goodland:
+OoT hookshot pillar
+
+Darth-Koopa: iQue textures
+https://github.com/Darth-Koopa
+
+Matteoki:
+Wii Home Menu textures
+
+Nerrel's MM N64HD:
+http://www.emutalk.net/threads/56677-Majora-s-Mask-N64HD-Project
+
+OoT Community Retexture:
+http://www.emutalk.net/threads/55307-Zelda-Ocarina-of-time-Community-Retexture-Project-V7
+
+Pizza:
+3DS Magic Bar, HUD Buttons and text box background
+
+tao's Zelda Games Japanese HD Fonts:
+https://forums.dolphin-emu.org/Thread-zelda-games-japanese-hd-fonts 
+
+Third M:
+Custom Link hair textures
+
+turpinator:
+3DS style clock decoration (2Ship), MM Link map icon, Notebook background
+
+
+
+==================
+= Special Thanks =
+==================
+
+Admentus: Providing textures and quality control
+https://forums.dolphin-emu.org/User-admentus
+
+Nerrel: Texture pack base
+http://www.emutalk.net/members/116669-Nerrel
+

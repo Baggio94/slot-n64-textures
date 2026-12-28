@@ -1,0 +1,89 @@
+Author: GhostlyDark
+Last Updated: 2026-02-17
+Release: v2.6.0
+Progress: 100%
+
+Website:
+https://evilgames.eu/texture-packs/sm64-reloaded.htm
+
+GitHub:
+https://github.com/GhostlyDark/SM64-Reloaded
+
+
+
+===========
+= Sources =
+===========
+
+Fanfreluche's Fan Font 
+https://github.com/Fanfreluche/SUPERMARIO64-hires-texture-pack
+
+Hypatia's Hi-Res Wind Waker (Termina Invasion)
+https://onthegreatsea.tumblr.com/DOWNLOADS
+
+Mollymutt's Super Mario 64
+https://emulationking.com/mollymutts-super-mario-64-retexture/
+
+MU-TH-UR's Super Mario 64
+https://emulationking.com/mu-th-urs-super-mario-64-texture-pack/
+
+Nerrel's MM N64HD (Termina Invasion)
+http://www.emutalk.net/threads/56677-Majora-s-Mask-N64HD-Project
+
+p3st's Texture Pack
+https://github.com/p3st-textures/p3st-Texture_pack
+
+Poke Headroom's Render96 HD Texture Pack
+https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK
+
+SM64 Redrawn
+https://github.com/TechieAndroid/sm64redrawn
+
+Super Mario 64 - Plumbers Unite Edition (by Roovahlees & Teaufou)
+http://www.emutalk.net/threads/57431-Super-Mario-64-Plumbers-Unite-Edition
+
+
+
+Icon: Bomb (Termina Invasion)
+https://www.svgrepo.com/svg/422654/bomb
+
+Icon: Clock (Italian translation)
+https://www.mariowiki.com/File:Plus_Clock_Artwork_-_Super_Mario_3D_World.png
+
+Icon: Link Head (Termina Invasion)
+https://cults3d.com/de/modell-3d/haus/link-the-legend-of-zelda-2d
+
+Icon: Majora's Mask Clock (Termina Invasion)
+http://thecwaftyblog.blogspot.com/2014/08/tutorial-tuesday-majoras-mask-clock.html
+
+Icon: Ocarina (Termina Invasion)
+https://www.svgrepo.com/svg/240626/ocarina
+
+Icon: Triforce (Termina Invasion)
+https://www.svgrepo.com/svg/323529/triforce
+
+Painting: Jolly Roger Bay
+https://www.deviantart.com/rs200groupb/art/Jolly-Roger-Bay-238446343
+
+
+
+Admentus:
+Technical assistance
+
+James:
+Rupee object (Termina Invasion) 
+
+Matteoki:
+Wii Home Menu textures
+
+michaeltung:
+Grindel texture 
+
+Rulesless:
+Italian textures 
+
+turpinator:
+Link icon (Termina Invasion)
+
+WARIO:
+iQue textures 
