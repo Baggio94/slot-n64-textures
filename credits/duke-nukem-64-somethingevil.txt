@@ -1,0 +1,103 @@
+Duke Nukem 64 HD textures
+Adapted to the Nintendo 64 by SomeThingEviL
+https://www.emutalk.net/threads/somethingevils-duke-nukem-64-high-resolution-textures.43893/
+
+The textures come from the Duke Nukem 3D High Resolution Pack. They are the
+work of its artists, listed by SomeThingEviL with the pack:
+
+----------------
+Highres textures
+----------------
+ADM
+Alexander Filippov
+AlgorithMan
+Alias Conrad Coldwood
+Another Duke Fan
+Audiocraz
+BlitZ
+cage
+Daedolon
+Ding Bat
+DLT
+dood!
+Dreams
+DukeAtomic
+Ecmaster76
+endmilled
+Fearpi
+Gman
+gt1750
+Hendricks266
+Impact
+JaJo
+Jblade
+jimbob
+Kef Nukem
+Kev_Hectic
+Kevin9er
+Killd a ton
+L2theKING
+Lemming
+motionblur
+NightFright
+Night Hacker
+nyne
+ooppee
+Parkar
+Piccolo
+Piterplus
+princetonEO
+Rellik66
+Roger
+Quakis
+Semicharm
+Sky Fox
+Swiss Cheeseman
+Tesserex
+theRobot
+toadie2k
+Tip
+Viciarg
+WarHammer
+yossa
+-------------------
+3D models and skins (used to make Sprites)
+-------------------
+AlgorithMan
+Besli
+Blunty
+Cipher
+dood!
+Dr. Kill
+DukeAtomic
+drvarek
+Ecmaster76
+efikkan
+Eric R
+Esslan
+Forder
+General Failure
+GodBlitZor
+gt1750
+Hellbound
+ilovefoxes
+Jokke_r
+Killd a ton
+Kralex
+L2theKING
+Madaut
+MagNet
+Mean Person
+motionblur
+Mr.Fibbles
+Parkar
+Piterplus
+Plagman
+Renegado
+Roma Loom
+Sky Fox
+Soul Collector
+Swiss Cheeseman
+Tea Monster
+YicklePigeon
+zilppuri
