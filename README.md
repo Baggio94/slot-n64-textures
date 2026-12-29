@@ -9,6 +9,7 @@ unpacks them while they download, straight into its own folder.
 | Super Mario 64 | [SM64 Reloaded 2.6.0](https://github.com/GhostlyDark/SM64-Reloaded) | GhostlyDark | 221 MB | 229 MB |
 | Mario Kart 64 | [MK64 Reloaded 2026.04.03](https://github.com/GhostlyDark/MK64-Reloaded) | GhostlyDark | 596 MB | 616 MB |
 | Majora's Mask | [MM Reloaded 11.0.2](https://github.com/GhostlyDark/MM-Reloaded) | GhostlyDark | 1.1 GB | 1.1 GB |
+| Ocarina of Time | [OoT Reloaded 11.0.0](https://github.com/GhostlyDark/OoT-Reloaded), in two files | GhostlyDark | 3.2 GB | 3.4 GB |
 | Super Smash Bros. | [SSB Reloaded 2.0.1](https://github.com/GhostlyDark/SSB-Reloaded) | GhostlyDark | 254 MB | 266 MB |
 | Turok 3: Shadow of Oblivion | [Turok 3 Reloaded 1.0.1](https://github.com/GhostlyDark/Turok3-Reloaded) | GhostlyDark | 472 MB | 491 MB |
 | Resident Evil 2 | [RE2 Reloaded 2.0.0](https://github.com/GhostlyDark/RE2-Reloaded) | GhostlyDark | 1.6 GB | 1.8 GB |
